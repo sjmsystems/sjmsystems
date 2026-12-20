@@ -94,6 +94,13 @@ export function MetaPixelAndConsent() {
   }, []);
 
   useEffect(() => {
+    document.body.classList.toggle("cookie-banner-open", isBannerOpen);
+    return () => {
+      document.body.classList.remove("cookie-banner-open");
+    };
+  }, [isBannerOpen]);
+
+  useEffect(() => {
     if (consent === "accepted") {
       initAndTrackMetaPixel();
     } else if (consent === "rejected") {
@@ -114,77 +121,26 @@ export function MetaPixelAndConsent() {
   if (!isBannerOpen) return null;
 
   return (
-    <aside
-      aria-label="Preferenze sui cookie"
-      style={{
-        position: "fixed",
-        left: "20px",
-        bottom: "20px",
-        zIndex: 2147483640,
-        width: "min(410px, calc(100vw - 40px))",
-        background: "#0F1424",
-        color: "#F7F8FC",
-        border: "1px solid rgba(62, 207, 178, 0.35)",
-        borderRadius: "14px",
-        padding: "16px 18px",
-        boxShadow: "0 20px 50px rgba(3, 7, 18, 0.45)",
-        fontFamily: "var(--font-body, 'Inter', sans-serif)",
-        fontSize: "13.5px",
-        lineHeight: 1.5,
-      }}
-    >
-      <div
-        style={{
-          display: "flex",
-          justifyContent: "space-between",
-          alignItems: "center",
-          marginBottom: "8px",
-        }}
-      >
-        <strong style={{ fontSize: "14px", color: "#FFFFFF" }}>
-          Preferenze cookie e misurazione
-        </strong>
+    <aside className="sjm-cookie-banner" aria-label="Preferenze sui cookie">
+      <div className="sjm-cookie-head">
+        <strong>Preferenze cookie e misurazione</strong>
       </div>
-      <p style={{ margin: "0 0 12px 0", color: "#C6D0E3" }}>
-        Usiamo cookie tecnici necessari e, solo con il tuo consenso, il Meta Pixel per misurare le
-        campagne.{" "}
-        <a href="/privacy" style={{ color: "#3ECFB2", textDecoration: "underline" }}>
-          Privacy &amp; Cookie Policy
-        </a>
-        .
+      <p className="sjm-cookie-copy">
+        Cookie tecnici necessari e, solo con il tuo consenso, Meta Pixel per misurare le campagne.{" "}
+        <a href="/privacy">Privacy &amp; Cookie Policy</a>.
       </p>
-      <div style={{ display: "flex", flexWrap: "wrap", gap: "8px" }}>
+      <div className="sjm-cookie-actions">
         <button
           type="button"
+          className="sjm-cookie-btn sjm-cookie-btn-ghost"
           onClick={() => handleChoice("rejected")}
-          style={{
-            flex: "1 1 140px",
-            padding: "9px 12px",
-            borderRadius: "8px",
-            border: "1px solid rgba(255, 255, 255, 0.28)",
-            background: "transparent",
-            color: "#FFFFFF",
-            fontWeight: 600,
-            fontSize: "13px",
-            cursor: "pointer",
-          }}
         >
           Rifiuta facoltativi
         </button>
         <button
           type="button"
+          className="sjm-cookie-btn sjm-cookie-btn-accept"
           onClick={() => handleChoice("accepted")}
-          style={{
-            flex: "1 1 140px",
-            padding: "9px 12px",
-            borderRadius: "8px",
-            border: "1px solid #3ECFB2",
-            background: "#3ECFB2",
-            color: "#061014",
-            fontWeight: 700,
-            fontSize: "13px",
-            cursor: "pointer",
-          }}
         >
           Accetta tutti
         </button>

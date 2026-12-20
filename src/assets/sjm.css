@@ -2635,3 +2635,370 @@ section#hero h1.hero-title span.highlight-italic {
   }
 }
 
+/* ─── Fix contrasto, logo navbar, reveal, cookie banner, mobile CTA e sezione Reels ─── */
+.nav-logo img {
+  height: 44px !important;
+  width: 44px !important;
+  object-fit: contain;
+  mix-blend-mode: normal !important;
+}
+.footer-logo img {
+  height: 36px !important;
+  width: 36px !important;
+  object-fit: contain;
+}
+.service-tag {
+  color: #0D6E5C !important;
+  -webkit-text-fill-color: #0D6E5C !important;
+  border: 1px solid rgba(13, 110, 92, 0.28) !important;
+  background: rgba(62, 207, 178, 0.14) !important;
+  font-weight: 600 !important;
+}
+.section-label {
+  color: #0D6E5C;
+}
+#hero .section-label,
+#problema .section-label,
+#reels .section-label,
+#inerzia .section-label {
+  color: #3ECFB2;
+}
+
+/* Card Casi Studio scansionabili (numeri in evidenza) */
+.cs-metric {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #E4E8F2;
+}
+.cs-metric-num {
+  font-family: var(--font-display, 'Space Grotesk', sans-serif);
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #0F1424;
+  line-height: 1.1;
+}
+.cs-metric-badge {
+  font-family: var(--font-mono, monospace);
+  font-size: 11px;
+  font-weight: 600;
+  color: #0D6E5C;
+  background: rgba(62, 207, 178, 0.14);
+  border: 1px solid rgba(13, 110, 92, 0.25);
+  padding: 3px 9px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+.cs-problem {
+  margin-bottom: 12px;
+  padding-bottom: 12px;
+  font-size: 14px;
+  line-height: 1.55;
+  color: #334155 !important;
+}
+.cs-result {
+  display: block !important;
+  font-size: 14px;
+  line-height: 1.55;
+  color: #0F1424 !important;
+  margin-bottom: 12px;
+}
+.privacy-nav .btn,
+.prenota-nav .btn {
+  width: auto !important;
+  flex-shrink: 0;
+}
+.cs-quote {
+  font-size: 13px;
+  color: #475569 !important;
+  border-left: 2px solid #3ECFB2;
+  padding-left: 12px;
+  padding-top: 8px;
+}
+
+/* Sezione Video Reels reali (@sjmsystems.it) */
+#reels {
+  background: #0A0C12;
+  padding: 88px 0;
+  position: relative;
+}
+.reels-header {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto 48px;
+}
+.reels-header .section-title {
+  color: #FFFFFF !important;
+  -webkit-text-fill-color: #FFFFFF !important;
+}
+.reels-header .section-sub {
+  color: #B6C2D9 !important;
+  -webkit-text-fill-color: #B6C2D9 !important;
+  margin: 0 auto;
+}
+.reels-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+  align-items: stretch;
+}
+.reel-card {
+  background: #111625;
+  border: 1px solid rgba(62, 207, 178, 0.24);
+  border-radius: 16px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  box-shadow: 0 18px 46px rgba(0, 0, 0, 0.45);
+}
+.reel-tag {
+  font-family: var(--font-mono, monospace);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #3ECFB2;
+}
+.reel-video-box {
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #06080E;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+.reel-video-box video {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+.reel-title {
+  font-family: var(--font-display, 'Space Grotesk', sans-serif);
+  font-size: 18px;
+  font-weight: 700;
+  color: #FFFFFF;
+  line-height: 1.25;
+}
+.reel-desc {
+  font-size: 14px;
+  color: #CBD5E1;
+  line-height: 1.55;
+  margin-top: auto;
+}
+.reels-ai-note {
+  margin-top: 28px;
+  text-align: center;
+  font-family: var(--font-mono, monospace);
+  font-size: 12px;
+  color: #94A3B8;
+}
+.reels-cta-wrap {
+  text-align: center;
+  margin-top: 32px;
+}
+
+/* Differenziatori tecnici (Zero lock-in, deterministico, AI Act) */
+.pillars-strip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 36px;
+}
+.pillar-box {
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid #E4E8F2;
+  border-radius: 12px;
+  padding: 20px 22px;
+  box-shadow: 0 8px 24px -12px rgba(15, 20, 36, 0.08);
+}
+.pillar-box strong {
+  display: block;
+  font-family: var(--font-display, 'Space Grotesk', sans-serif);
+  font-size: 16px;
+  color: #0F1424;
+  margin-bottom: 6px;
+}
+.pillar-box span {
+  font-size: 13.5px;
+  color: #475569;
+  line-height: 1.55;
+}
+
+/* Pannello Contatti pulito (Calendly + Chat + Email diretta) */
+.contact-panel {
+  background: #FFFFFF;
+  border: 1px solid #E4E8F2;
+  border-radius: 16px;
+  padding: 32px;
+  box-shadow: 0 18px 44px -16px rgba(15, 20, 36, 0.12);
+}
+.contact-booking-box {
+  background: rgba(62, 207, 178, 0.10);
+  border: 1px solid rgba(13, 110, 92, 0.25);
+  border-radius: 12px;
+  padding: 24px 20px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+.contact-booking-title {
+  font-family: var(--font-display, 'Space Grotesk', sans-serif);
+  font-weight: 700;
+  color: #0F1424 !important;
+  -webkit-text-fill-color: #0F1424 !important;
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+.contact-booking-sub {
+  font-size: 14px;
+  color: #334155 !important;
+  line-height: 1.55;
+  margin-bottom: 16px;
+}
+.contact-alt-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.contact-alt-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 16px;
+  border-radius: 10px;
+  border: 1px solid #E4E8F2;
+  background: #F8FAFC;
+}
+.contact-alt-info strong {
+  display: block;
+  font-size: 14px;
+  color: #0F1424;
+}
+.contact-alt-info span {
+  font-size: 13px;
+  color: #475569;
+}
+.contact-alt-actions {
+  display: flex;
+  gap: 8px;
+  flex-shrink: 0;
+}
+.contact-mini-btn {
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  border: 1px solid #CBD5E1;
+  background: #FFFFFF;
+  color: #0F1424;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.contact-mini-btn.primary {
+  background: #0F1424;
+  border-color: #0F1424;
+  color: #FFFFFF;
+}
+
+/* Cookie banner responsive (mai sovrapposto a chat o CTA su mobile) */
+.sjm-cookie-banner {
+  position: fixed;
+  left: 20px;
+  bottom: 20px;
+  z-index: 2147483640;
+  width: min(400px, calc(100vw - 40px));
+  background: #0F1424;
+  color: #F7F8FC;
+  border: 1px solid rgba(62, 207, 178, 0.35);
+  border-radius: 14px;
+  padding: 16px 18px;
+  box-shadow: 0 20px 50px rgba(3, 7, 18, 0.45);
+  font-family: var(--font-body, 'Inter', sans-serif);
+  font-size: 13.5px;
+  line-height: 1.5;
+}
+.sjm-cookie-head {
+  margin-bottom: 6px;
+  color: #FFFFFF;
+  font-size: 14px;
+}
+.sjm-cookie-copy {
+  margin: 0 0 12px 0;
+  color: #C6D0E3;
+}
+.sjm-cookie-copy a {
+  color: #3ECFB2;
+  text-decoration: underline;
+}
+.sjm-cookie-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.sjm-cookie-btn {
+  flex: 1 1 135px;
+  padding: 9px 12px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 13px;
+  cursor: pointer;
+}
+.sjm-cookie-btn-ghost {
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  background: transparent;
+  color: #FFFFFF;
+}
+.sjm-cookie-btn-accept {
+  border: 1px solid #3ECFB2;
+  background: #3ECFB2;
+  color: #061014;
+  font-weight: 700;
+}
+
+/* Mobile CTA e chat launcher separati con margine netto */
+@media (max-width: 900px) {
+  .reels-grid {
+    grid-template-columns: 1fr;
+    max-width: 340px;
+    margin: 0 auto;
+  }
+  .pillars-strip {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 767px) {
+  .mobile-cta {
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    left: 14px !important;
+    right: 86px !important;
+    bottom: 16px !important;
+    min-height: 54px;
+    padding: 10px 14px !important;
+    font-size: 13.5px !important;
+    line-height: 1.25;
+  }
+  body.cookie-banner-open .mobile-cta {
+    opacity: 0;
+    pointer-events: none;
+  }
+  .sjm-cookie-banner {
+    left: 14px;
+    right: 14px;
+    bottom: 90px;
+    width: auto;
+  }
+  .contact-alt-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+

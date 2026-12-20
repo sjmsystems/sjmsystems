@@ -72,9 +72,30 @@ function Prenota() {
           left: 0;
           right: 0;
           z-index: 100;
-          background: rgba(10, 12, 18, 0.95);
+          background: rgba(10, 12, 18, 0.96);
           backdrop-filter: blur(16px);
           border-bottom: 1px solid #1E2535;
+        }
+        .prenota-nav .nav-inner {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          gap: 12px;
+          min-height: 68px;
+          height: auto;
+          padding: 12px 0;
+        }
+        .prenota-nav .nav-brand-name {
+          font-family: var(--font-display, sans-serif);
+          font-weight: 700;
+          font-size: 15px;
+          color: #FFFFFF;
+          white-space: nowrap;
+        }
+        @media (max-width: 540px) {
+          .prenota-nav .nav-brand-name {
+            display: none;
+          }
         }
         .prenota-hero {
           padding-top: 60px;
@@ -178,24 +199,14 @@ function Prenota() {
             <a
               href="/"
               className="logo"
-              style={{ display: "flex", alignItems: "center", gap: "12px" }}
+              style={{ display: "flex", alignItems: "center", gap: "10px", flexShrink: 0 }}
             >
               <img
-                src="/media/sjm-logo.png"
+                src="/media/sjm-mark.png"
                 alt="SJM Systems Engineering"
-                style={{ height: "36px", width: "auto" }}
+                style={{ height: "34px", width: "34px", objectFit: "contain" }}
               />
-              <span
-                style={{
-                  fontFamily: "var(--font-display, sans-serif)",
-                  fontWeight: 700,
-                  fontSize: "16px",
-                  color: "#FFFFFF",
-                  letterSpacing: "-0.01em",
-                }}
-              >
-                SJM Systems Engineering
-              </span>
+              <span className="nav-brand-name">SJM Systems Engineering</span>
             </a>
             <div className="nav-links">
               <a href="/#servizi" style={{ color: "#D8DEEA" }}>
@@ -218,11 +229,13 @@ function Prenota() {
               href="/"
               className="btn btn-secondary"
               style={{
-                padding: "8px 18px",
+                padding: "8px 16px",
                 fontSize: "13px",
                 background: "rgba(255,255,255,0.12)",
                 color: "#FFFFFF",
                 border: "1px solid rgba(255,255,255,0.25)",
+                whiteSpace: "nowrap",
+                flexShrink: 0,
               }}
             >
               ← Torna alla home
@@ -260,13 +273,24 @@ function Prenota() {
               </div>
             </div>
 
-            {/* Calendly con altezza esplicita 750px inline e via CSS per evitare qualsiasi scroll interno */}
+            {/* Calendly con altezza esplicita 750px inline e link di fallback diretto */}
             <div className="calendario-container">
               <div
                 className="calendly-inline-widget"
                 data-url="https://calendly.com/sebajvr-gpt/30min?hide_gdpr_banner=1&background_color=ffffff&text_color=0f1424&primary_color=3ecfb2"
                 style={{ minWidth: "320px", height: "750px", width: "100%" }}
               />
+              <p style={{ marginTop: "16px", fontSize: "14px", color: "#4B5568" }}>
+                Non vedi il calendario o preferisci aprire in una nuova scheda?{" "}
+                <a
+                  href="https://calendly.com/sebajvr-gpt/30min"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{ color: "#0D6E5C", fontWeight: 600, textDecoration: "underline" }}
+                >
+                  Apri Calendly direttamente →
+                </a>
+              </p>
             </div>
           </section>
         </main>

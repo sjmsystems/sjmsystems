@@ -43,9 +43,30 @@ function PrivacyPage() {
           position: sticky;
           top: 0;
           z-index: 100;
-          background: rgba(10, 12, 18, 0.95);
+          background: rgba(10, 12, 18, 0.96);
           backdrop-filter: blur(16px);
           border-bottom: 1px solid #1E2535;
+        }
+        .privacy-nav .nav-inner {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          gap: 12px;
+          min-height: 68px;
+          height: auto;
+          padding: 12px 0;
+        }
+        .privacy-nav .nav-brand-name {
+          font-family: var(--font-display, sans-serif);
+          font-weight: 700;
+          font-size: 15px;
+          color: #FFFFFF;
+          white-space: nowrap;
+        }
+        @media (max-width: 540px) {
+          .privacy-nav .nav-brand-name {
+            display: none;
+          }
         }
         .privacy-main {
           max-width: 860px;
@@ -111,33 +132,26 @@ function PrivacyPage() {
             <a
               href="/"
               className="logo"
-              style={{ display: "flex", alignItems: "center", gap: "12px" }}
+              style={{ display: "flex", alignItems: "center", gap: "10px", flexShrink: 0 }}
             >
               <img
-                src="/media/sjm-logo.png"
+                src="/media/sjm-mark.png"
                 alt="SJM Systems Engineering"
-                style={{ height: "36px", width: "auto" }}
+                style={{ height: "34px", width: "34px", objectFit: "contain" }}
               />
-              <span
-                style={{
-                  fontFamily: "var(--font-display, sans-serif)",
-                  fontWeight: 700,
-                  fontSize: "16px",
-                  color: "#FFFFFF",
-                }}
-              >
-                SJM Systems Engineering
-              </span>
+              <span className="nav-brand-name">SJM Systems Engineering</span>
             </a>
             <a
               href="/"
               className="btn btn-secondary"
               style={{
-                padding: "8px 18px",
+                padding: "8px 16px",
                 fontSize: "13px",
                 background: "rgba(255,255,255,0.12)",
                 color: "#FFFFFF",
                 border: "1px solid rgba(255,255,255,0.25)",
+                whiteSpace: "nowrap",
+                flexShrink: 0,
               }}
             >
               ← Torna alla home
@@ -196,7 +210,7 @@ function PrivacyPage() {
 
             <h2>3. Cookie e gestione del consenso</h2>
             <p>
-              Il sito memorizza in locale (`sjm_cookie_consent_v1`) la tua scelta sui cookie
+              Il sito memorizza in locale (<code>sjm_cookie_consent_v1</code>) la tua scelta sui cookie
               facoltativi. Se rifiuti o non esprimi il consenso, il Meta Pixel non viene caricato né
               attivato. Puoi modificare o revocare il consenso in qualsiasi momento:
             </p>

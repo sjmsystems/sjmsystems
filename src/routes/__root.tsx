@@ -102,7 +102,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { property: "og:image:type", content: "image/jpeg" },
       {
         property: "og:image:alt",
-        content: "SJM Systems Engineering — Recupera tempo e fatturato, eliminando il lavoro manuale",
+        content:
+          "SJM Systems Engineering — Recupera tempo e fatturato, eliminando il lavoro manuale",
       },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "SJM Systems Engineering — Sistemi operativi su misura" },
@@ -156,6 +157,12 @@ function RootComponent() {
 
 function RelevanceChatWidget() {
   const [isOpen, setIsOpen] = useState(false);
+
+  useEffect(() => {
+    const openChat = () => setIsOpen(true);
+    window.addEventListener("sjm-open-chat", openChat);
+    return () => window.removeEventListener("sjm-open-chat", openChat);
+  }, []);
   const chatUrl =
     "https://app.relevanceai.com/agents/d7b62b/c32d1d9d-99cd-45b2-915d-2e468808d18a/ca2199c5-77fa-4073-8db6-04fd153f8713/embed-chat?hide_tool_steps=false&hide_file_uploads=false&hide_conversation_list=false&bubble_style=agent&primary_color=%233ECFB2&bubble_icon=pd%2Fchat&input_placeholder_text=Scrivi+qui...&hide_logo=true&hide_description=false";
   const agentImageUrl =
@@ -163,18 +170,18 @@ function RelevanceChatWidget() {
 
   const launcherStyle: CSSProperties = {
     position: "fixed",
-    right: "20px",
-    bottom: "20px",
+    right: "16px",
+    bottom: "16px",
     zIndex: 2147483647,
-    width: "80px",
-    height: "80px",
+    width: "60px",
+    height: "60px",
     borderRadius: "999px",
-    border: "1px solid rgba(255,255,255,0.9)",
+    border: "2px solid rgba(62, 207, 178, 0.75)",
     background: isOpen
       ? "var(--color-verdino, #3ECFB2)"
-      : `#fff url("${agentImageUrl}") center / cover no-repeat`,
+      : `#0B0F19 url("${agentImageUrl}") center / cover no-repeat`,
     color: "#061014",
-    boxShadow: "0 18px 46px rgba(3,7,18,0.35)",
+    boxShadow: "0 14px 36px rgba(3,7,18,0.4)",
     display: "flex",
     alignItems: "center",
     justifyContent: "center",
@@ -210,13 +217,17 @@ function RelevanceChatWidget() {
       ) : null}
       <button
         type="button"
+        className="sjm-chat-launcher"
         aria-label={isOpen ? "Chiudi chat" : "Apri chat"}
         aria-expanded={isOpen}
         onClick={() => setIsOpen((open) => !open)}
         style={launcherStyle}
       >
         {isOpen ? (
-          <span aria-hidden="true" style={{ fontSize: "34px", lineHeight: 1, transform: "translateY(-1px)" }}>
+          <span
+            aria-hidden="true"
+            style={{ fontSize: "34px", lineHeight: 1, transform: "translateY(-1px)" }}
+          >
             ×
           </span>
         ) : null}
@@ -224,4 +235,3 @@ function RelevanceChatWidget() {
     </>
   );
 }
-
