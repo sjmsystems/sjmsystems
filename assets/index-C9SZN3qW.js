@@ -1,4 +1,4 @@
-import{j as e}from"./index-BghoE6zd.js";import{c as i}from"./sjm-Bp2DupFw.js";const n=`
+import{j as e}from"./index-DfYZQEUd.js";import{c as i}from"./sjm-Bp2DupFw.js";const n=`
   <!-- ─── Nav ─── -->
   <nav id="main-nav" class="hero-readable-nav" style="background: rgba(255,255,255,0.96); border-bottom: 1px solid rgba(15,20,36,0.12); backdrop-filter: blur(14px); box-shadow: 0 8px 24px rgba(15,20,36,0.10);">
     <div class="container">
@@ -646,6 +646,8 @@ import{j as e}from"./index-BghoE6zd.js";import{c as i}from"./sjm-Bp2DupFw.js";co
           <li><a href="#case-studies">Casi Studio</a></li>
           <li><a href="#contatti">Contatti</a></li>
           <li><a href="mailto:info@sjmsystems.it">info@sjmsystems.it</a></li>
+          <li><a href="/privacy">Privacy &amp; Cookie</a></li>
+          <li><a href="#cookie-settings" data-cookie-settings="true">Preferenze cookie</a></li>
           <li><a href="https://www.linkedin.com/in/sebastianjmellace" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
           <li>
             <a href="https://www.linkedin.com/in/sebastian-javier-mellace-3864471aa/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn di Sebastián Javier Mellace">
@@ -653,7 +655,7 @@ import{j as e}from"./index-BghoE6zd.js";import{c as i}from"./sjm-Bp2DupFw.js";co
             </a>
           </li>
         </ul>
-        <p class="footer-copy">© 2026 SJM Systems Engineering. Tutti i diritti riservati.</p>
+        <p class="footer-copy">© 2026 SJM Systems Engineering di Sebastian Javier Mellace — Via Camillo Ugoni 3, 20158 Milano · P.IVA IT12591640961 · Tutti i diritti riservati.</p>
       </div>
     </div>
   </footer>
