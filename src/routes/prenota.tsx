@@ -175,22 +175,44 @@ function Prenota() {
         {/* Navigation Bar coerente con sjmsystems.it */}
         <nav className="prenota-nav">
           <div className="container nav-inner">
-            <a href="/" className="logo" style={{ display: "flex", alignItems: "center", gap: "12px" }}>
+            <a
+              href="/"
+              className="logo"
+              style={{ display: "flex", alignItems: "center", gap: "12px" }}
+            >
               <img
                 src="/media/sjm-logo.png"
                 alt="SJM Systems Engineering"
                 style={{ height: "36px", width: "auto" }}
               />
-              <span style={{ fontFamily: "var(--font-display, sans-serif)", fontWeight: 700, fontSize: "16px", color: "#FFFFFF", letterSpacing: "-0.01em" }}>
+              <span
+                style={{
+                  fontFamily: "var(--font-display, sans-serif)",
+                  fontWeight: 700,
+                  fontSize: "16px",
+                  color: "#FFFFFF",
+                  letterSpacing: "-0.01em",
+                }}
+              >
                 SJM Systems Engineering
               </span>
             </a>
             <div className="nav-links">
-              <a href="/#servizi" style={{ color: "#D8DEEA" }}>Servizi</a>
-              <a href="/#come-funziona" style={{ color: "#D8DEEA" }}>Come Funziona</a>
-              <a href="/#case-studies" style={{ color: "#D8DEEA" }}>Casi Studio</a>
-              <a href="/#about" style={{ color: "#D8DEEA" }}>Chi sono</a>
-              <a href="/#faq" style={{ color: "#D8DEEA" }}>FAQ</a>
+              <a href="/#servizi" style={{ color: "#D8DEEA" }}>
+                Servizi
+              </a>
+              <a href="/#come-funziona" style={{ color: "#D8DEEA" }}>
+                Come Funziona
+              </a>
+              <a href="/#case-studies" style={{ color: "#D8DEEA" }}>
+                Casi Studio
+              </a>
+              <a href="/#about" style={{ color: "#D8DEEA" }}>
+                Chi sono
+              </a>
+              <a href="/#faq" style={{ color: "#D8DEEA" }}>
+                FAQ
+              </a>
             </div>
             <a
               href="/"
@@ -219,7 +241,8 @@ function Prenota() {
             </h1>
             <p className="prenota-subtitle">
               Analizzo insieme a te i processi della tua azienda per individuare dove l'automazione
-              e gli agenti AI generano il ritorno più alto. Nessun impegno, nessun pitch commerciale.
+              e gli agenti AI generano il ritorno più alto. Nessun impegno, nessun pitch
+              commerciale.
             </p>
 
             <div className="prenota-pills-row">
@@ -251,7 +274,17 @@ function Prenota() {
         {/* Footer scuro istituzionale */}
         <footer className="prenota-footer">
           <div className="container">
-            <p>© {new Date().getFullYear()} SJM Systems Engineering — Tutti i diritti riservati.</p>
+            <p>
+              © {new Date().getFullYear()} SJM Systems Engineering di Sebastian Javier Mellace —
+              P.IVA IT12591640961 ·{" "}
+              <a href="/privacy" style={{ color: "#3ECFB2" }}>
+                Privacy &amp; Cookie
+              </a>{" "}
+              ·{" "}
+              <a href="#cookie-settings" data-cookie-settings="true" style={{ color: "#3ECFB2" }}>
+                Preferenze cookie
+              </a>
+            </p>
           </div>
         </footer>
       </div>
